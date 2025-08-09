@@ -1,0 +1,204 @@
+/* HEADER */
+
+/* OVERALL STYLING */
+*{
+  margin: 0;
+  padding: 0;
+  font-family: Assistant, -apple-system, BlinkMacSystemFont,Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  /* telling that the heigth and width already defined is the final-any extra border, padding are going to be outside that predefined dimentions */
+  box-sizing: border-box;
+}
+
+
+/* FOR HEADER */
+header{
+  /* Use of FLEX BOX for appearance in a row in header */
+  display:flex;
+  background-color: #ffffff;
+  /* No width as it has taken default all width of the container */
+  height: 80px;
+  /* horizontal alignment */
+  justify-content: space-between;
+  /* vertical alignment */
+  align-items: center;
+  border-bottom: 1px solid #f6f6f6;
+
+}
+
+
+/* LOGO */
+.image_logo{
+  width:53px ;
+  height:36px ;
+}
+.logo_container{
+  margin-left: 4%;
+}
+
+
+/* NAVIGATION BAR */
+.nav{
+  min-width: 500px;
+  display: flex;
+  justify-content: space-evenly;
+}
+.nav a{
+  font-size: 14px;
+  letter-spacing: .3px;
+  color: #282c3f;
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 28px 0;
+  /* only adding border at hover creates issue that when ever we hover ut shakes the container to adjust border so we also added border to the containder and changed color to white so that it wont be visible  */
+   border-bottom: 4px solid #ffffff;
+}
+.nav a sup{
+  font-size: 10px;
+  color: #ff3f6c; 
+}
+.nav a:hover{
+  border-bottom: 4px solid #f54e77;
+}
+
+
+/* SEARCH BAR */
+.search_bar{
+  height: 40px;
+  min-width: 400px;
+  /* so that it takes required remaining width */
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+}
+.search_icon{
+  height: 20px;
+  /* overall box sizing but for this icon to fit in we need padding to be inside so  */
+  box-sizing: content-box;
+  padding: 10px;
+  background: #f5f5f6;
+  color:#2B2C3F;
+  font-weight: 300;
+  /* Order:left-top -> right-top -> right-bottom -> left-bottom */
+  border-radius: 4px 0 0 4px;
+
+}
+.search_input{
+  color: #696e79;
+  background: #f5f5f6;
+  border: 1px solid #f5f5f6;
+  /* so that the search bar grows and shrink */
+  flex-grow: 1;
+  height: 40px;
+  border: 0;
+  border-radius: 0 4ox 4px 0;
+
+
+}
+
+
+/* ACTION BAR */
+.action_bar{
+  margin-right: 4%;
+}
+.action_bar{
+  display: flex;
+  min-width:210px;
+  justify-content:space-around;
+ 
+}
+.action_container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* MAIN */
+
+/* BANNER IMAGE */
+.banner_image{
+  width:100%;
+}
+.banner_container{
+  margin: 40px 0;
+}
+
+/* CATEGORY */
+
+.category_heading{
+  text-transform: uppercase;
+  color: #3e4152;
+  letter-spacing: .15em;
+  font-size: 1.8em;
+  margin: 50px 0 10px 30px;
+  max-height: 5em;
+  font-weight: 700;
+}
+
+.category_items{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+
+}
+
+.sale_item{
+  width: 250px;
+  height: auto;
+
+}
+
+.category_heading{
+  text-transform: uppercase;
+  color: #3e4152;
+  letter-spacing: .15em;
+  font-size: 1.8em;
+  margin: 50px 0 10px 30px;
+  max-height: 5em;
+  font-weight: 700;
+
+}
+
+
+/*FOOTER */
+
+.footer_column{
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+}
+
+
+.footer_container {
+  padding: 30px 0 40px 0;
+  background-color: #fafbfc;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.footer_column {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer_column h3 {
+ color: #282c3f;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.footer_column a {
+  text-decoration: none;
+  color: #696b79;
+  font-size: 15px;
+  padding-bottom: 5px;
+}
+
+/* COPYRIGHT SECTION */
+
+.copyright{
+  text-align: end;
+  padding: 15px;
+  font-size: 11px;
+}
